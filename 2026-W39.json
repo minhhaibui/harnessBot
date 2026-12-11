@@ -1,0 +1,403 @@
+{
+  "metrics": {
+    "sessions": 17,
+    "codeSessions": 3,
+    "codeNoVerify": 0,
+    "codeNoReview": 1,
+    "toolErrors": 72,
+    "retryLoops": 6,
+    "classifierDenials": 1,
+    "userRejected": 1,
+    "corrections": 2,
+    "compacts": 1
+  },
+  "samples": [
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-22",
+      "text": "Bash: cd /private/tmp/claude-501/-Users-avada-Project-youtube-work-project/755c27c5-d0 → Exit code 1 Bắt đầu ở đây · RX "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-22",
+      "text": "Read → File content (25016 tokens) exceeds maximum allowed tokens (25000). Use offset and limit parameters to read speci"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-22",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project/docs/guide && sed -n 1,60p phan-c-n → Exit code 1 <!-- Nguồn: https:/"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-22",
+      "text": "Bash: which ant && ant auth status 2>&1 | head -5 → Exit code 1 ant not found"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-23",
+      "text": "mcp__claude-in-chrome__navigate → Tab 864136657 is not in Claude's tab group for this session. Tools can only target tab"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-23",
+      "text": "mcp__claude-in-chrome__find → The button \"Gọi thử Claude CLI\" is not present in the accessibility tree. The page contain"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-23",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project && ls -a | head -20; for f in .env → Exit code 1 . .. .idea README.md"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-24",
+      "text": "Bash: python3 - <<'EOF' p='src/ytstudio/tts.py'; s=open(p).read() s=s.replace('''API = → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "Bash: which yt-dlp ffmpeg; yt-dlp --version → Exit code 127 yt-dlp not found /opt/homebrew/bin/ffmpeg (eval):1: command "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "Bash: python3 - <<'EOF' import json d=json.load(open('data/scan.json')) def walk(o): → Exit code 1 /@TheEntireHistoryDoc"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "mcp__claude-in-chrome__javascript_tool → JavaScript execution error: TypeError: Failed to fetch at window.ytq (<anonymou"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "mcp__claude-in-chrome__javascript_tool"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "mcp__claude-in-chrome__browser_batch → The \"browser_batch\" tool did not respond in time. If Chrome is on another compute"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "Bash: sleep 120; cd /private/tmp/claude-501/-Users-avada-Project-youtube-work-project/ → <tool_use_error>Blocked: sleep "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project/app/data/videos/2 && ffmpeg -hide_b → Exit code 1 Argument 'voice-v2-"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-26",
+      "text": "Bash: cp video.mp4 video-draft1.mp4 && mkdir -p /Users/avada/Project/youtube-work-proj → Exit code 1 (eval):1: no matche"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-27",
+      "text": "Bash: cmp voice-v2-fixed.mp3 voice.mp3 && echo \"mp3 identical\"; cmp voice-v2-fixed.srt → Exit code 1 mp3 identical srt i"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-27",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project/app && uv run python - <<'EOF' impo → Exit code 1 == From Crown to Du"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-24",
+      "text": "mcp__claude-in-chrome__javascript_tool → JavaScript execution error: TypeError: Failed to fetch at s.fetch (chrome-exten"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-24",
+      "text": "mcp__claude-in-chrome__javascript_tool"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-24",
+      "text": "Bash: cat .gitignore && git rm --cached -q .env && git status --short | head -3 → Exit code 1 data/ .venv/ __pycache__/ "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-27",
+      "text": "mcp__claude-in-chrome__tabs_context_mcp → Multiple Chrome browsers are connected to this account and none has been selec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-27",
+      "text": "mcp__claude-in-chrome__get_page_text → No text content found. Page may contain only images, videos, or canvas-based cont"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-25",
+      "text": "Bash: ls -la && cat /Users/avada/.claude/projects/-Users-avada-Project-youtube-work-pr → Exit code 1 total 88 drwxr-xr-x"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-25",
+      "text": "Bash"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-25",
+      "text": "cài xong rồi, làm lại bản D đi"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "Bash: git checkout Feature/SB-14709-klaviyo && git status -sb | head -3 → Exit code 1 error: Your local changes to the f"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__select_browser → No connected browser has deviceId \"dba2e619-\". Call list_connected_browsers to s"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__tabs_create_mcp → No tab group exists for this session yet. Call tabs_context_mcp with createIfEm"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__find → The accessibility tree does not contain any heading element with the text \"Recommended app"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "AskUserQuestion"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__find"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "Bash: cd /private/tmp/claude-501/-Users-avada-Project-shopable-video-worktree-1/3b5e1b → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__browser_batch → [resize_window] Successfully resized window containing tab 864136527 to 1024x800 "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "Bash: DISABLE_V8_COMPILE_CACHE=1 npx eslint <secret> → Exit code 128 fatal: pathspec '<secret>' did not match any files"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "Bash: grep -rn \"LookBlock\" packages/scripttag/src packages/assets/src --include=*.js - → Exit code 1 (eval):1: no matche"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-22",
+      "text": "mcp__claude-in-chrome__browser_batch"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-23",
+      "text": "Bash: env | grep -i \"gitlab\\|glab\" | sed 's/=.*/=<set>/'; ls ~/.config/glab-cli/config → Exit code 1 GITLAB_NPM_TOKEN=<s"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-24",
+      "text": "Read → File does not exist. Note: your current working directory is /Users/avada/Project/shopable-video-worktree-1."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-24",
+      "text": "Bash: cd /Users/avada/Project/shopable-video-worktree-1 && sed -n '/^.Shopvid__LookPan → Exit code 1 .Shopvid__LookPanel"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-24",
+      "text": "Bash: which -a claude; claude --version 2>/dev/null; ls -la $(which claude) 2>/dev/nul → Exit code 1 claude: aliased to "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-25",
+      "text": "Bash: source ~/.config/claude-routines/env 2>/dev/null; T=${GITLAB_TOKEN:-$GITLAB_NPM_ → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-25",
+      "text": "Bash: D=<secret> && python3 - \"$D\" <<'EOF' → Exit code 1 114: productMap: PropTypes.object, extensions/mp-tiktok-feed/as"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "Bash: cd /private/tmp/claude-501/-Users-avada-Project-shopable-video/0905bbcb-27af-4ee → Exit code 56"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "mcp__claude-in-chrome__javascript_tool → JavaScript execution error: TypeError: Failed to execute 'getComputedStyle' on "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "mcp__claude-in-chrome__computer → Permission denied for this action on this domain"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "mcp__claude-in-chrome__navigate → Tab 864139363 is not in Claude's tab group for this session. Tools can only target tab"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "mcp__claude-in-chrome__javascript_tool"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-25",
+      "text": "mcp__claude-in-chrome__find → The accessibility tree does not contain any element matching \"MCP card Manage button\". The"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-22",
+      "text": "Bash: git fetch origin master -q && git checkout master && git pull -q origin master & → Exit code 128 fatal: 'master' i"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-22",
+      "text": "Bash: F=packages/functions/src/index.js && sed -i '' '/^<<<<<<< HEAD$/d; /^=======$/d; → Exit code 2 39:import scheduleW"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "mcp__claude-in-chrome__select_browser → No connected browser has deviceId \"dba2e619-c5b2-4e35-a2b9-0f5f9de2cf0e\". Call l"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "Bash: grep -rn \"trackExpandedVideoView\" packages/scripttag/src | head; echo ===; grep → Exit code 1 <secret>.js:46: trac"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "Bash: grep -rn \"onTrackView\" packages/assets/src | grep -v scss | head; echo ===; grep → Exit code 1 <secret>.js:337: on"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "Bash: which bq && timeout 60 bq query --use_legacy_sql=false --project_id=sa-tiktok-fe → Exit code 1 bq not found"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "Bash: grep -n \"resetViews\\|sendBeacon\\|abImpressionSent\\|lastSentDataHash\" packages/sc → Exit code 1 8: * Uses sendBeaco"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "Bash: cat packages/functions/src/config/bigQuery.js 2>/dev/null | head -20; ls package → Exit code 1 const bigQueryConfi"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "sửa lại tooltip analytics cho đúng 90% đi"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "mcp__claude-in-chrome__browser_batch → Tab 0 is not in Claude's tab group for this session. Tools can only target tabs i"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-09-23",
+      "text": "mcp__claude-in-chrome__browser_batch"
+    }
+  ],
+  "errorKinds": {
+    "Bash cd": 9,
+    "Read": 3,
+    "Bash which": 4,
+    "mcp__claude-in-chrome__navigate": 2,
+    "mcp__claude-in-chrome__find": 5,
+    "Bash python3": 2,
+    "mcp__claude-in-chrome__javascript_tool": 14,
+    "mcp__claude-in-chrome__browser_batch": 10,
+    "Bash sleep": 1,
+    "Bash cp": 1,
+    "Bash cmp": 1,
+    "Bash cat": 2,
+    "mcp__claude-in-chrome__tabs_context_mcp": 1,
+    "mcp__claude-in-chrome__get_page_text": 1,
+    "Bash ls": 1,
+    "Bash git": 2,
+    "mcp__claude-in-chrome__select_browser": 2,
+    "mcp__claude-in-chrome__tabs_create_mcp": 1,
+    "Bash DISABLE_V8_COMPILE_CACHE=1": 1,
+    "Bash grep": 4,
+    "Bash env": 1,
+    "Bash source": 1,
+    "Bash D=packages/assets/src/pages/ManageFeeds/ManageFeedForm": 1,
+    "mcp__claude-in-chrome__computer": 1,
+    "Bash F=packages/functions/src/index.js": 1
+  }
+}

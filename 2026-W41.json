@@ -1,0 +1,361 @@
+{
+  "metrics": {
+    "sessions": 6,
+    "codeSessions": 3,
+    "codeNoVerify": 0,
+    "codeNoReview": 1,
+    "toolErrors": 65,
+    "retryLoops": 6,
+    "classifierDenials": 5,
+    "userRejected": 1,
+    "corrections": 6,
+    "compacts": 15
+  },
+  "samples": [
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__browser_batch → [computer:left_click] Clicked at (403, 374) [computer:wait] Waited for 2 seconds "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "Bash: ls -la /Users/avada/Project/youtube-work-project/app /Users/avada/Project/youtub → Exit code 1 /Users/avada/Projec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "Read → File does not exist. Note: your current working directory is /Users/avada/Project/youtube-work-project."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__find → The accessibility tree provided does not contain the elements requested. Specifically:"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "Bash: P=/Users/avada/Project/youtube-work-project cat $P/kenh/lich-su-toan-tap/QUY-TRI → Exit code 1 # Quy trình làm 1 v"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-05",
+      "text": "làm xong thì dừng lại nhé mai tôi sẽ lên xem video xem có gì cần phải sửa nưa xk nhé"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-06",
+      "text": "chọn A, còn lại ok, độ dài 15-18 phút, nhưng tại sao lại phải thêm cái (Full Documentary) nhỉ"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-06",
+      "text": "mcp__claude-in-chrome__switch_browser → No browser responded within the timeout. Make sure Chrome is open with the Claud"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-06",
+      "text": "mcp__claude-in-chrome__tabs_context_mcp → Multiple Chrome browsers are connected to this account and none has been selec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-06",
+      "text": "mcp__claude-in-chrome__computer → Can't interact with browser-internal or unparseable URLs. Navigate to a web page first"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-06",
+      "text": "mcp__claude-in-chrome__switch_browser"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-08",
+      "text": "mcp__claude-in-chrome__find"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-10-08",
+      "text": "Workflow → <tool_use_error>Workflow \"lam-video\" not found. Available: deep-research</tool_use_error>"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-05",
+      "text": "tại sao lại để vị trí 4, 8 mà không phải vị trí khác"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__computer → Can't interact with browser-internal or unparseable URLs. Navigate to a web page first"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__read_network_requests → Can't interact with browser-internal or unparseable URLs. Navigate to a w"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "Bash: R=/Users/avada/Project/shopable-video-worktree-1; sed -n 1,60p $R/feature/sb-102 → Exit code 1 # User Story: Tích "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "Bash: R=/Users/avada/Project/shopable-video-worktree-1; cat -n $R/packages/functions/s → Exit code 1 1 import {BadReques"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__javascript_tool → Can't interact with browser-internal or unparseable URLs. Navigate to a web pag"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__computer"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "Bash: S=/private/tmp/claude-501/-Users-avada-Project-shopable-video-worktree-1/6186954 → Exit code 1 maps 0 seglen 39 Tr"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__get_page_text → Permission denied for reading page content on this domain"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-07",
+      "text": "quan trọng nhất vẫn là chỗ klavyo kia đã chuẩn làm lại giống logic trước đây của tôi trước khi fix cái review của teachl"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-08",
+      "text": "Bash: R=/Users/avada/Project/shopable-video-worktree-1/packages/assets/src/pages/Integ → Exit code 1 // Card cao bằng ô "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-08",
+      "text": "Bash: R=/Users/avada/Project/shopable-video-worktree-1/packages; grep -n '\"test\"\\|\"jes → Exit code 1 (eval):1: no matche"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-05",
+      "text": "Bash: R=/Users/avada/Project/shopable-video/packages/assets/src; S=/Users/avada/Projec → Exit code 1 /Users/avada/Projec"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video",
+      "day": "2026-10-05",
+      "text": "AskUserQuestion"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__computer → Error capturing screenshot: Frame with ID 0 is showing error page"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-05",
+      "text": "mcp__claude-in-chrome__browser_batch → actions[0] (navigate) failed: Failed to navigate: No tab with id: 864149030. (0 c"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video",
+      "day": "2026-10-05",
+      "text": "tất cả những logic ở daskboad đã có sẵn hết rồi mình chỉ sửa lại giao diện phải k"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-06",
+      "text": "Bash: R=/Users/avada/Project/shopable-video; A=$R/packages/assets/src; S=/private/tmp/ → Exit code 1 Klaviyo.json 6 ar.j"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-06",
+      "text": "Artifact → This is not a judgement against Artifact. Repeat the identical Artifact call once now; it will be reviewed ag"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__get_page_text → Can't interact with browser-internal or unparseable URLs. Navigate to a web page "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__javascript_tool → Can't interact with browser-internal or unparseable URLs. Navigate to a web pag"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "mcp__claude-in-chrome__browser_batch"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "Bash Credential Materialization"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "mcp__atlassian__jira_update_issue"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "Bash: S=/private/tmp/claude-501/-Users-avada-Project-shopable-video/886a5f54-e4f7-419e → Exit code 1 [ { \"column_name\": "
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "Bash Modify Shared Resources"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "Bash Modify Shared Resources"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-07",
+      "text": "Bash: R=/Users/avada/Project/shopable-video; S=/private/tmp/claude-501/-Users-avada-Pr → Exit code 1 M extensions/mp-tik"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "Bash: R=/Users/avada/Project/shopable-video; rm -rf $R/packages/scripttag/src/helpers/ → Exit code 1 52:### ✅ ISS-11 · c"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "mcp__claude-in-chrome__find → There are no \"ShopVid video cards\" or \"shoppable video widget\" elements present in the acc"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "Bash: R=/Users/avada/Project/shopable-video/packages; cat $R/scripttag/src/components/ → Exit code 1 import React, {useS"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "Bash: R=/Users/avada/Project/shopable-video/packages/functions/src; cat $R/services/vi → Exit code 1 import { FIELD_AB, "
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "mcp__claude-in-chrome__javascript_tool"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "mcp__claude-in-chrome__find"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-10-08",
+      "text": "Bash Unrequested Commit in a Connected App"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video",
+      "day": "2026-10-09",
+      "text": "https://space.avada.net/browse/SB-17036 sửa lại cho tôi đi"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-07",
+      "text": "Edit → <tool_use_error>File has not been read yet. Read it first before writing to it.</tool_use_error>"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-07",
+      "text": "Grep → <tool_use_error>Error: No such tool available: Grep. Grep is not available in this session — search file contents"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-05",
+      "text": "Bash: R=/Users/avada/Project/shopable-video; B=/Users/avada/Project/second-brain; g(){ → Exit code 1 (eval):1: defining "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-05",
+      "text": "Bash: B=/Users/avada/Project/second-brain; grep -n \"chưa merge master\\|Chưa merge mast → Exit code 1 /Users/avada/Projec"
+    }
+  ],
+  "errorKinds": {
+    "mcp__claude-in-chrome__browser_batch": 13,
+    "Bash ls": 1,
+    "Read": 2,
+    "mcp__claude-in-chrome__find": 7,
+    "Bash P=/Users/avada/Project/youtube-work-project": 1,
+    "mcp__claude-in-chrome__switch_browser": 4,
+    "mcp__claude-in-chrome__tabs_context_mcp": 1,
+    "mcp__claude-in-chrome__computer": 6,
+    "Workflow": 1,
+    "mcp__claude-in-chrome__read_network_requests": 1,
+    "Bash R=/Users/avada/Project/shopable-video-worktree-1;": 2,
+    "mcp__claude-in-chrome__javascript_tool": 5,
+    "Bash S=/private/tmp/claude-501/-Users-avada-Project-shopable-video-worktree-1/61869543-d9f1-41f7-bbb9-cb33edbc9146/scratchpad;": 1,
+    "mcp__claude-in-chrome__get_page_text": 3,
+    "Bash R=/Users/avada/Project/shopable-video-worktree-1/packages/assets/src/pages/Integrations/Components;": 1,
+    "Bash R=/Users/avada/Project/shopable-video-worktree-1/packages;": 1,
+    "Bash R=/Users/avada/Project/shopable-video/packages/assets/src;": 1,
+    "Bash R=/Users/avada/Project/shopable-video;": 4,
+    "Artifact": 1,
+    "Bash S=/private/tmp/claude-501/-Users-avada-Project-shopable-video/886a5f54-e4f7-419e-8946-398972590d7e/scratchpad;": 2,
+    "Bash R=/Users/avada/Project/shopable-video/packages;": 1,
+    "Bash R=/Users/avada/Project/shopable-video/packages/functions/src;": 1,
+    "Edit": 2,
+    "Grep": 2,
+    "Bash B=/Users/avada/Project/second-brain;": 1
+  }
+}

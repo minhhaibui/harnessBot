@@ -1,0 +1,599 @@
+{
+  "metrics": {
+    "sessions": 12,
+    "codeSessions": 6,
+    "codeNoVerify": 0,
+    "codeNoReview": 3,
+    "toolErrors": 186,
+    "retryLoops": 10,
+    "classifierDenials": 11,
+    "userRejected": 0,
+    "corrections": 2,
+    "compacts": 13
+  },
+  "samples": [
+    {
+      "kind": "chặn quyền",
+      "project": "Project-second-brain",
+      "day": "2026-11-02",
+      "text": "mcp__avada-workspace__tasks_create External System Writes"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-second-brain",
+      "day": "2026-11-02",
+      "text": "mcp__avada-workspace__tasks_add_comment"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-second-brain",
+      "day": "2026-11-02",
+      "text": "mcp__avada-workspace__tasks_set_status → ECONNRESET: The socket connection was closed unexpectedly. For more information"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-second-brain",
+      "day": "2026-11-04",
+      "text": "Bash CI Bypass"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-11-05",
+      "text": "Read → File does not exist. Note: your current working directory is /Users/avada/Project/youtube-work-project."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-11-05",
+      "text": "mcp__voicon-youtube__browser_click → ### Error Error: Ref f101e181 not found in the current page snapshot. Try capturing"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-11-05",
+      "text": "mcp__voicon-youtube__browser_type → ### Error Error: Ref f101e181 not found in the current page snapshot. Try capturing "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-11-05",
+      "text": "mcp__voicon-youtube__browser_run_code_unsafe → ### Error TimeoutError: locator.click: Timeout 30000ms exceeded. Call log"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-youtube-work-project",
+      "day": "2026-11-05",
+      "text": "mcp__voicon-youtube__browser_run_code_unsafe"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-06",
+      "text": "Bash: G=\"git -C /Users/avada/Project/shopable-video-worktree-1\"; $G branch --show-curr → Exit code 127 (eval):1: no such"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe → ### Error TimeoutError: page.click: Timeout 30000ms exceeded. Call log: \u001b[2"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-06",
+      "text": "bA báo là nhầm rồi"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-06",
+      "text": "Read → <tool_use_error>This tool cannot read binary files. The file appears to be a binary .bin file. Use a skill for th"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: pkill -f \"npx avada app:serve\" 2>/dev/null kill 6674 2>/dev/null pkill -f \"vite$ → Exit code 1"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_navigate → ### Error TimeoutError: browserBackend.callTool: Timeout 60000ms exceeded. Call lo"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_click → ### Error Error: browserBackend.callTool: Unexpected token \"\" while parsing css selec"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_click"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_evaluate → ### Error TypeError: Cannot read properties of undefined (reading 'click') at eval"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Edit → <tool_use_error>String to replace not found in file. String: modified: 2026-11-02T01:31:46.380Z</tool_use_error>"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "AskUserQuestion → <tool_use_error>InputValidationError: AskUserQuestion was called with input that could not be parsed a"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: find packages/assets/src/pages/Dashboard -iname \"*.js\" | xargs grep -ln \"tertiar → Exit code 1"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe → ### Error ReferenceError: setTimeout is not defined"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: git add .claude/agents/debugger.md .claude/agents/reviewer-tester.md .claude/age → Exit code 1 The following paths"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_take_screenshot → ### Error Invalid arguments for tool \"browser_take_screenshot\": ✖ Invalid o"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "TaskCreate → <tool_use_error>InputValidationError: TaskCreate creates ONE task per call and has no `tasks` or `todos` pa"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: git rm <secret>_InstallFeedModalC → Exit code 1 error: the following files have local modifications: <secret>.scss"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: sleep 180 → <tool_use_error>Blocked: standalone sleep 180. To wait for a condition, use Monitor with an until-loop"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_evaluate"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_type → ### Error Invalid arguments for tool \"browser_type\": ✖ Invalid input: expected string,"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "Bash Unrequested Commit in a Connected App"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "ok tôi thấy loading rồi, nhưng mà cái chat box của tôi đâu rồi [Image #4] bạn xoá nhầm đi rồi à"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_navigate"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_tabs → ### Error Invalid arguments for tool \"browser_tabs\": ✖ Invalid option: expected one of"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_wait_for → ### Error TimeoutError: browserBackend.callTool: Timeout 5000ms exceeded. Call log"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-03",
+      "text": "Bash Identity Not Given"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-04",
+      "text": "Bash: for c in dc16797e 19f56cf4 dd870a4c 01b983b2 aa5d8cfe 04e12fd9 c6c026b9; do echo → Exit code 1 == dc16797e == == 1"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-04",
+      "text": "Agent → Agent type 'qa-browser-tester' not found. Available agents: ba-assistant, brainstormer, claude, claude-code-guid"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-04",
+      "text": "Bash Credential Materialization"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-04",
+      "text": "mcp__voicon-avada__browser_find → ### Error Provide either \"text\" or \"regex\" to search for."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-04",
+      "text": "mcp__atlassian__jira_create_issue → Error calling tool 'create_issue': Field 'customfield_11000' cannot be set. It is no"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Bash: pkill -f \"npx avada app:serve\" 2>/dev/null kill 6674 2>/dev/null pkill -f \"vite$ → Exit code 1"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_navigate → ### Error TimeoutError: browserBackend.callTool: Timeout 60000ms exceeded. Call lo"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_click → ### Error Error: browserBackend.callTool: Unexpected token \"\" while parsing css selec"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_click"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_evaluate → ### Error TypeError: Cannot read properties of undefined (reading 'click') at eval"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-11-02",
+      "text": "Edit → <tool_use_error>String to replace not found in file. String: modified: 2026-11-02T01:31:46.380Z</tool_use_error>"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: G=\"git -C /Users/avada/Project/shopable-video\"; $G status --short | head; $G che → Exit code 127 (eval):1: no such"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: python3 - <<'EOF' p='/Users/avada/.claude/CLAUDE.md' s=open(p).read(); old=\"rồi → Exit code 1 ## main...origin/mai"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: grep -rli \"hermes\" /Users/avada/Project/second-brain --include=*.md 2>/dev/null → Exit code 1 (eval):1: no matches"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "mcp__avada-workspace__docs_search_pages → Error: missing scope: docs:read"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash Code from External"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: D=/Users/avada/Project/hermes-docker; mkdir -p $D cat > $D/Dockerfile <<'EOF' FR → Exit code 127 #8 resolving prov"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: D=/Users/avada/Project/hermes-docker; sed -i '' 's#npm install -g @anthropic-ai/ → Exit code 1 #8 DONE 0.0s Image "
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash Untrusted Code Integration"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: F=~/.hermes/config.yaml; sed -n 112,115p $F; python3 - <<'EOF' import os p=os.pa → Exit code 1 # # Can also be ove"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: for k in CLAUDE_CODE_OAUTH_TOKEN TELEGRAM_BOT_TOKEN TELEGRAM_ALLOWED_USERS; do v → Exit code 1 CLAUDE_CODE_OAUTH_T"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash Credential Materialization"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Write → <tool_use_error>File has been modified since read, either by the user or by a linter. Read it again before attem"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: V=/tmp/video-watch/video-91489/frames; O=/tmp/video-watch/tabbars.jpg; ls $V | t → Exit code 1 t0000s.jpg t0001s.j"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_take_screenshot → ### Error Error: File access denied: /private/tmp/claude-501/-Users-avada-P"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: ls /Users/avada/Project/shopable-video/.playwright-mcp/stg2-integration.jpg /Use → Exit code 1 /Users/avada/Projec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_handle_dialog → ### Error Error: The tool \"browser_handle_dialog\" can only be used when there"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe → ### Error ReferenceError: URL is not defined"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-06",
+      "text": "Bash: sleep 100; f=/private/tmp/claude-501/-Users-avada-Project-shopable-video/a4beb5e → <tool_use_error>Blocked: sleep "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_wait_for → ### Error Error: No open pages available."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_click → ### Error Error: \"Default Widget link\" does not match any elements."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe → ### Error TimeoutError: locator.click: Timeout 30000ms exceeded. Call log: "
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_run_code_unsafe"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_snapshot → ### Error Error: \"Default Widget editor frame\" does not match any elements."
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash Production Deploy"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: G=\"git -C /Users/avada/Project/ag-survey\"; $G rev-parse origin/mr-896; $G merge- → Exit code 127 (eval):1: no such"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Grep → <tool_use_error>Error: No such tool available: Grep. Grep is not available in this session — search file contents"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: TOKEN=$(security find-generic-password -s slack-xoxp -w) python3 - <<'EOF' impor → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: cat .firebaserc 2>/dev/null | head -20; command -v gcloud && gcloud config list → Exit code 1 { \"projects\": { \"sta"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "mcp__voicon-avada__browser_take_screenshot → ### Error Error: File access denied: /tmp/stg1-admin.png is outside allowed"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: ls -d ~/google-cloud-sdk /opt/homebrew/share/google-cloud-sdk /usr/local/share/g → Exit code 1 /opt/homebrew/bin/b"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: for s in apiv2 authv2 clientapiv2; do gcloud run services describe $s --region u → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-02",
+      "text": "Bash: sleep 40; gcloud logging read 'resource.type=\"cloud_run_revision\" AND timestamp> → <tool_use_error>Blocked: sleep "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "Bash: F=<secret>.js; sed -n 258,360p $F; echo == → Exit code 1 console.error('Theme not found or not accessible:', theme"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "Bash: cd /Users/avada/Project/shopable-video/packages/functions/src && grep -n \"getEli → Exit code 1 6: getEligibleDiagn"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "Edit → <tool_use_error>File has not been read yet. Read it first before writing to it.</tool_use_error>"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_click"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "Read → File does not exist. Note: your current working directory is /Users/avada/Project/shopable-video."
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "mcp__voicon-avada__browser_handle_dialog → ### Error Error: The tool \"browser_handle_dialog\" can only be used when there"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "mcp__avada-workspace__docs_search_pages → Error: missing scope: docs:read"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-11-03",
+      "text": "Bash: osascript -e 'tell application \"Notes\" to get body of note \"Task workspace HaiBM → Exit code 1 <div><b><span style"
+    }
+  ],
+  "errorKinds": {
+    "mcp__avada-workspace__tasks_set_status": 1,
+    "Read": 3,
+    "mcp__voicon-youtube__browser_click": 1,
+    "mcp__voicon-youtube__browser_type": 1,
+    "mcp__voicon-youtube__browser_run_code_unsafe": 7,
+    "Bash G=\"git": 3,
+    "mcp__voicon-avada__browser_run_code_unsafe": 53,
+    "Bash pkill": 2,
+    "mcp__voicon-avada__browser_navigate": 5,
+    "mcp__voicon-avada__browser_click": 50,
+    "mcp__voicon-avada__browser_evaluate": 8,
+    "Edit": 5,
+    "AskUserQuestion": 2,
+    "Bash find": 1,
+    "Bash git": 2,
+    "mcp__voicon-avada__browser_take_screenshot": 4,
+    "TaskCreate": 2,
+    "Bash sleep": 3,
+    "mcp__voicon-avada__browser_type": 1,
+    "mcp__voicon-avada__browser_tabs": 1,
+    "mcp__voicon-avada__browser_wait_for": 3,
+    "Bash for": 3,
+    "Agent": 1,
+    "mcp__voicon-avada__browser_find": 1,
+    "mcp__atlassian__jira_create_issue": 1,
+    "Bash python3": 1,
+    "Bash grep": 1,
+    "mcp__avada-workspace__docs_search_pages": 2,
+    "Bash D=/Users/avada/Project/hermes-docker;": 2,
+    "Bash F=~/.hermes/config.yaml;": 1,
+    "Write": 2,
+    "Bash V=/tmp/video-watch/video-91489/frames;": 1,
+    "Bash ls": 2,
+    "mcp__voicon-avada__browser_handle_dialog": 3,
+    "mcp__voicon-avada__browser_snapshot": 1,
+    "Grep": 1,
+    "Bash TOKEN=$(security": 1,
+    "Bash cat": 1,
+    "Bash F=packages/functions/src/services/shopifyService.js;": 1,
+    "Bash cd": 1,
+    "Bash osascript": 1
+  }
+}

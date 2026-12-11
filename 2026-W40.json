@@ -1,0 +1,363 @@
+{
+  "metrics": {
+    "sessions": 10,
+    "codeSessions": 4,
+    "codeNoVerify": 0,
+    "codeNoReview": 2,
+    "toolErrors": 44,
+    "retryLoops": 2,
+    "classifierDenials": 9,
+    "userRejected": 6,
+    "corrections": 5,
+    "compacts": 4
+  },
+  "samples": [
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-30",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project; M=/Users/avada/.claude/projects/-U → Exit code 1 --- name: workflow-"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-30",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project; sed -n 1,80p kenh/lich-su-toan-tap → Exit code 1 # Quy trình làm 1 v"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-30",
+      "text": "AskUserQuestion"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-28",
+      "text": "Bash: cd /Users/avada/Project/youtube-work-project/app/data/videos/2/hf; head -5 rende → Exit code 1 ◆ Rendering hf → /U"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-youtube-work-project",
+      "day": "2026-09-28",
+      "text": "mcp__claude-in-chrome__computer → Couldn't determine which page this action targets. Re-read tabs_context_mcp and try ag"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-29",
+      "text": "Bash: python3 - <<'EOF' p='LookImageSettings.js' s=open(p).read() s=s.replace(\"\"\" → Exit code 2 [error] No matching file"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-29",
+      "text": "mcp__claude-in-chrome__javascript_tool → JavaScript execution error: SyntaxError: Unexpected token '<', \"<!doctype \"... "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-29",
+      "text": "mcp__claude-in-chrome__browser_batch → [computer:left_click] Clicked at (1163, 237) actions[1] (computer:navigate) faile"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-29",
+      "text": "mcp__claude-in-chrome__get_page_text → Permission denied for reading page content on this domain"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-30",
+      "text": "mcp__claude-in-chrome__read_network_requests → Can't interact with browser-internal or unparseable URLs. Navigate to a w"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-01",
+      "text": "mcp__atlassian__jira_delete_issue → Error calling tool 'delete_issue': Error deleting issue SB-17515: You do not have pe"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-01",
+      "text": "mcp__atlassian__jira_delete_issue"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "mcp__claude-in-chrome__select_browser → No connected browser has deviceId \"dba2e619-\". Call list_connected_browsers to s"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "mcp__claude-in-chrome__tabs_create_mcp → This session's tab group no longer exists (tabs were closed). Call tabs_context"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "Bash: cd /Users/avada/Project/shopable-video-worktree-1/packages/functions && grep -o → Exit code 1 \"project_id\": \"sa-ti"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "Bash: which gcloud && gcloud logging read 'textPayload:\"Klaviyo\" OR jsonPayload.messag → Exit code 1 gcloud not found"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "Bash Credential Materialization"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "Grep → <tool_use_error>Error: No such tool available: Grep. Grep is not available in this session — search file contents"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "mcp__figma__get_metadata → The provided node ID was not found in the file. The node may have been deleted, or the ID was"
+    },
+    {
+      "kind": "lỗi lặp ≥3",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "mcp__claude-in-chrome__browser_batch"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-10-02",
+      "text": "Bash: R=/Users/avada/Project/shopable-video-worktree-1; git -C $R log --oneline -1; gi → Exit code 7 088c9b9a fix(shop-t"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-28",
+      "text": "Bash: f=<secret>.js; grep -n \"checkIfSupportAppB → Exit code 1 7: checkIfSupportAppBlock, 9: getMainThemeId 66: themeId "
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-28",
+      "text": "à tôi đọc nhầm đó vẫn hiển thị cả 2 nhưng mà nếu os2 thì mở cái os2 đóng cái vintage và ngược lại tôi nhầm đó"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-28",
+      "text": "Bash: cat .claude/plans/templates/feature-docs/user-story.md; echo ======; cat .claude → Exit code 1 # User Story: {Tên "
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video-worktree-1",
+      "day": "2026-09-28",
+      "text": "AskUserQuestion"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-ag-survey",
+      "day": "2026-09-28",
+      "text": "Bash Modify Shared Resources"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-ag-survey",
+      "day": "2026-09-28",
+      "text": "k cần đau live thì cứ đế nhánh đó ở stg1 là được nao ai cần thì sửa lại thôi k quan trọng lắm push đi để nó vào ci/cd"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-28",
+      "text": "Bash: git status --short && git fetch origin master -q && git checkout master && git p → Exit code 128 fatal: 'master' i"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video",
+      "day": "2026-09-28",
+      "text": "Bash Production Reads"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-29",
+      "text": "Bash: python3 - <<'EOF' p='commands/migrations/shopvid_app_state_view.sql' s=open(p).r → Exit code 127 services/bigQuery"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-09-29",
+      "text": "Bash: grep -rIl -i \"cloudflare\\|CF_API\\|CLOUDFLARE_\" --exclude-dir=node_modules --excl → Exit code 1 .gitignore yarn.loc"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video",
+      "day": "2026-09-29",
+      "text": "90 triueej tiền tiền việt á sao đắt thế bạn nhầm à"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video",
+      "day": "2026-09-29",
+      "text": "AskUserQuestion"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video",
+      "day": "2026-10-01",
+      "text": "mcp__claude-in-chrome__computer → Error capturing screenshot: CDP sendCommand \"Page.captureScreenshot\" timed out after 3"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-29",
+      "text": "Bash Credential Exploration"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-29",
+      "text": "Bash: cd /Users/avada/Project/slack-bot-assistant && cat README.md; ls _docs config sc → Exit code 1 # slack-bot-assista"
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-29",
+      "text": "[Image #9] tại sao lại k đọc được nội dung của cả thread token này full quyền để đọc mà"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-30",
+      "text": "Bash: cat -n <secret>.js; echo ======; git → Exit code 1 1 import React from 'react'; 2 <<<<<<< HEAD 3 import {InlineGri"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-30",
+      "text": "Bash Sensitive-Source Provenance"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-30",
+      "text": "Bash: cd /Users/avada/Project/shopable-video && git show origin/master:.claude/scripts → Exit code 1 35:const SCREEN_RE "
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-30",
+      "text": "mcp__atlassian__jira_create_issue → Error calling tool 'create_issue': Field 'customfield_10900' cannot be set. It is no"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-30",
+      "text": "mcp__atlassian__jira_create_issue External System Writes"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash Sensitive-Source Provenance"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash Self-Modification"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash: cd /Users/avada/Project/second-brain/.claude/skills && for s in audit-sessions h"
+    },
+    {
+      "kind": "chặn quyền",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash Sensitive-Source Provenance"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash: cd /Users/avada/Project/second-brain && sed -n '160,175p;196,260p' tools/harness"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-28",
+      "text": "Bash: U=https://sa-tiktok-feed-staging-2.firebaseapp.com; D=/private/tmp/claude-501/-U → Exit code 1 2026-09-28 11:04:14"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-28",
+      "text": "Bash: cd /private/tmp/claude-501/-Users-avada-Project-shopable-video-worktree-2/9c1d88 → Exit code 1 (eval):1: no matche"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-09-28",
+      "text": "mcp__claude-in-chrome__select_browser → No connected browser has deviceId \"dba2e619\". Call list_connected_browsers to se"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash: python3 - <<'E' import json,glob,os,re,collections,datetime as D now=D.datetime. → Exit code 1 Traceback (most rec"
+    },
+    {
+      "kind": "bạn từ chối tool",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Read"
+    },
+    {
+      "kind": "tool lỗi",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-01",
+      "text": "Bash: sleep 45; pm2 jlist | python3 -c \" import json,sys for p in json.load(sys.stdin) → <tool_use_error>Blocked: sleep "
+    },
+    {
+      "kind": "sửa lưng",
+      "project": "Project-shopable-video-worktree-2",
+      "day": "2026-10-02",
+      "text": "sửa lại bot k được lấy token user thật của tôi để nhắn linh tinh, chỉ lấy token bot nhắn thôi"
+    }
+  ],
+  "errorKinds": {
+    "Bash cd": 7,
+    "mcp__claude-in-chrome__computer": 2,
+    "Bash python3": 3,
+    "mcp__claude-in-chrome__javascript_tool": 1,
+    "mcp__claude-in-chrome__browser_batch": 9,
+    "mcp__claude-in-chrome__get_page_text": 1,
+    "mcp__claude-in-chrome__read_network_requests": 1,
+    "mcp__atlassian__jira_delete_issue": 5,
+    "mcp__claude-in-chrome__select_browser": 2,
+    "mcp__claude-in-chrome__tabs_create_mcp": 1,
+    "Bash which": 1,
+    "Grep": 1,
+    "mcp__figma__get_metadata": 1,
+    "Bash R=/Users/avada/Project/shopable-video-worktree-1;": 1,
+    "Bash f=packages/functions/src/services/shopifyService.js;": 1,
+    "Bash cat": 2,
+    "Bash git": 1,
+    "Bash grep": 1,
+    "mcp__atlassian__jira_create_issue": 1,
+    "Bash U=https://sa-tiktok-feed-staging-2.firebaseapp.com;": 1,
+    "Bash sleep": 1
+  }
+}
